@@ -8,7 +8,8 @@
 |---|---|
 | `lint` | `pnpm lint`, `pnpm typecheck`, `pnpm format:check` |
 | `test` | `pnpm test:server`, `pnpm test:coverage` (доод хязгаар 80%), coverage тайлан хадгалах |
-| `build` | `pnpm build` (дээрх хоёр тэнцсэний дараа) |
+| `security-scan` | `pnpm audit --audit-level=high`: high/critical эмзэг багц байвал унана (`test`-ийн дараа) |
+| `build` | `pnpm build` (`lint`, `test`, `security-scan` тэнцсэний дараа) |
 | `notify` | Аль нэг job унавал имэйл илгээх |
 
 ## GitHub дээр тохируулах (репогийн админ хийнэ)
@@ -40,4 +41,12 @@ Secret тохируулаагүй бол имэйлийн алхам алгас�
 **Туршаагүй:** унасан үед имэйл илгээх алхам (secret тохируулаагүй, job унаагүй).
 Эх репо `Programming-process/RENTX` дээр Actions ажиллаагүй байгаа.
 
-Нэмэлт даалгавар (Slack мэдэгдэл, аюулгүй байдлын скан, deploy preview) хийгээгүй.
+**Аюулгүй байдлын скан:** `security-scan` job-ыг нэмсэн. Нэмэхийн өмнө `pnpm audit` 20
+эмзэг байдал (1 critical, 8 high) олсон, бүгд dev хэрэгсэлд (`vite`, `vitest`, `jsdom`,
+`postcss`, `ws`...) байсан, production хамаарал цэвэр байсан. `vite`, `vitest`,
+`@vitest/coverage-v8` болон бусдыг шинэчилж, `package-lock.json`, `pnpm-lock.yaml`-ийг
+синхрончилсны дараа `npm audit`, `pnpm audit` хоёулаа 0 эмзэг байдал үзүүлнэ.
+Шинэ advisory гарвал энэ job унаж, `notify` имэйл илгээнэ.
+
+Нэмэлт даалгавар (Slack мэдэгдэл, deploy preview, өөрчлөгдсөн файлаар matrix) хийгээгүй:
+Slack webhook, deploy орчин шаардлагатай.

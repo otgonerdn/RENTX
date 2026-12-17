@@ -49,8 +49,24 @@ jobs:
           path: coverage/
           if-no-files-found: ignore
 
+  # Fails the pipeline when a dependency has a known high or critical advisory.
+  security-scan:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm audit --audit-level=high
+
   build:
-    needs: [lint, test]
+    needs: [lint, test, security-scan]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -70,7 +86,7 @@ jobs:
   # EMAIL_USERNAME and EMAIL_PASSWORD (a Gmail app password); without them the
   # step is skipped. NOTIFY_EMAIL (a repository variable) sets the recipient.
   notify:
-    needs: [lint, test, build]
+    needs: [lint, test, security-scan, build]
     if: failure()
     runs-on: ubuntu-latest
     env:
