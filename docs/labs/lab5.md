@@ -10,7 +10,7 @@
 | Алхам | Хийсэн зүйл | Үр дүн |
 |---|---|---|
 | Red | `tests/CalendarAvailability.test.tsx`-д 4 тест бичсэн | 4 тест унасан |
-| Green | `api.getAvailability`, хуанлийн захиалгатай өдрийн логик | frontend-ийн 169 тест тэнцсэн |
+| Green | `api.getAvailability`, хуанлийн захиалгатай өдрийн логик | тест тэнцсэн; нийт frontend-ийн 175, серверийн 58 тест |
 | Refactor | Давхцлын шалгалтыг `overlapsBooking` нэг функцэд төвлөрүүлсэн | тестүүд тэнцсэн хэвээр |
 
 Хүлээн авах шалгуур:
@@ -23,9 +23,11 @@
 
 - **Өмнө нь хийсэн:** түрээсийн үйл ажиллагааны API (захиалга батлах, QR, check-out/in).
 - **Одоо хийсэн:** захиалгын хуанли, алдаа боловсруулалт, CI.
-- **Саад:** `enkhbayarmunkhbayar1016-creator/RENTX` репо руу push хийх эрхгүй (403).
+- **Саад:** `Programming-process/RENTX` болон `enkhbayarmunkhbayar1016-creator/RENTX` руу шууд push хийх эрхгүй (403), тиймээс fork `otgonerdn/RENTX` ашигласан.
 
 ## Үндсэн салбарт нэгтгэх
 
-Код `feature/booking-calendar` салбарт байна. Pull Request нээх, review, CI,
-merge алхмууд push хийсний дараа үлдсэн.
+Код `feature/booking-calendar` салбарт, fork-д push хийгдсэн. Pull Request нээгдсэн:
+[PR #1](https://github.com/Programming-process/RENTX/pull/1) (`main` руу). CI fork дээр
+ногоон ажилласан ([Лаб 8](lab8.md)). Үлдсэн: багийн гишүүний review, `main` руу merge
+(репогийн write эрхтэй хүн хийнэ).
