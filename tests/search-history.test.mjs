@@ -18,7 +18,7 @@ const request = async (path, token, options = {}) => {
     ...options,
     headers: {
       ...(token ? { Authorization: `Bearer ${token}` } : {}),
-      ...(options.headers ?? {}),
+      ...options.headers,
     },
   })
   return {

@@ -312,7 +312,7 @@ export const createMemoryAuthStore = () => {
         return null
       }
       users.set(user.id, { ...user })
-      const { passwordHash, passwordSalt, ...publicFields } = user
+      const { passwordHash: _hash, passwordSalt: _salt, ...publicFields } = user
       return publicFields
     },
     async deleteExpiredSessions() {

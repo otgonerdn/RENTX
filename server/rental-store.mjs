@@ -97,7 +97,7 @@ export const createMemoryRentalStore = () => {
     async recordCheckEvent({ event, bookingStatus, maintenanceTask }) {
       const booking = bookings.get(event.bookingId)
       if (!booking || !event.allowedFrom.includes(booking.status)) return null
-      const { allowedFrom, ...saved } = event
+      const { allowedFrom: _allowedFrom, ...saved } = event
       checkEvents.push(saved)
       booking.status = bookingStatus
       if (maintenanceTask) tasks.set(maintenanceTask.id, { ...maintenanceTask })
@@ -496,7 +496,7 @@ export const createPostgresRentalStore = (pool) => ({
           ],
         )
       }
-      const { allowedFrom, ...saved } = event
+      const { allowedFrom: _allowedFrom, ...saved } = event
       return { event: saved, booking: bookingFromRow(updated.rows[0]) }
     })
   },
