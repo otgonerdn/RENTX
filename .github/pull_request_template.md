@@ -15,5 +15,6 @@
 - [ ] `npm run lint`, `npm run typecheck`, `npm run format:check` тэнцсэн
 - [ ] Шинэ үйлдэлд тест бичсэн
 - [ ] Баримт бичгийг шинэчилсэн
+- [ ] Багийн гишүүн code review хийсэн (CONTRIBUTING.md-ийн Definition of Done)
 
 ## Нэмэлт тэмдэглэл

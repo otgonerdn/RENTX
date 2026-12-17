@@ -137,5 +137,23 @@ render.yaml         # Render deployment configuration
 - Manager and fixer accounts must be provisioned by an administrator; public registration is restricted to renters.
 - The database stores account credentials, hashed session tokens, and short-lived verification challenges. Dashboard equipment data remains sample data.
 
+## Төсөл, багийн гишүүд (Лаб 1)
+
+**Зорилго:** тоног төхөөрөмж түрээслэлтийн үйл ажиллагааг (захиалга, QR check-in/out,
+эвдрэл, засвар) нэг системд удирдах, давхар захиалга болон хяналтын сул талыг арилгах.
+Хөгжүүлэлтийг Scrum аргаар, 2 долоо хоногийн Sprint-ээр явуулна. Дүрмийг
+[CONTRIBUTING.md](CONTRIBUTING.md)-ээс үзнэ.
+
+| Үүрэг | Гишүүн | Хариуцах зүйл |
+|---|---|---|
+| Product Owner | _(нэрээ бөглөнө)_ | Шаардлага, Product Backlog-ийн эрэмбэ |
+| Scrum Master | _(нэрээ бөглөнө)_ | Scrum процесс, саад бэрхшээлийг арилгах |
+| Frontend / UI | _(нэрээ бөглөнө)_ | React, Tailwind CSS интерфэйс |
+| Backend / IoT | _(нэрээ бөглөнө)_ | Express API, өгөгдлийн сан, IoT холболт |
+| AI / Data | _(нэрээ бөглөнө)_ | Телеметр, гажиг илрүүлэх загвар |
+| QA / Баримтжуулалт | _(нэрээ бөглөнө)_ | Тест, тайлан, баримт бичиг |
+
+Бүх гишүүн Development Team-д хамаарна.
+
 ##NOTES
 https://docs.google.com/document/d/1hfwc3QhKvPXcPAYTpc-VPqFWlpHFA3iaJMNPgIMcyV8/edit?usp=sharing
