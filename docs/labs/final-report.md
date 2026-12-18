@@ -37,8 +37,8 @@
 | Daily Stand-up (15 минут, гурван асуулт) | ◐ | Асуулт бүрт хариулсан тэмдэглэл бичсэн. Гэхдээ багийн бодит уулзалтын тэмдэглэл биш. Багаараа уулзаж, гишүүн бүрийн хариултыг энд нэмнэ. |
 | GitHub дээр Pull Request үүсгэх | ✔ | PR #1: `otgonerdn:feature/booking-calendar` → `Programming-process:main`. |
 | Багийн гишүүнээр code review хийлгэх | ✘ | Одоогоор хийгдээгүй. |
-| CI/CD-ээр тест ажиллуулах | ✔ | Fork дээр CI ногоон ажилласан (CI #1, #2). Эх репод Actions ажиллаагүй. |
-| Pull Request-ийг `main` руу merge хийх | ✘ | Репогийн write эрхтэй хүн хийнэ. Бидэнд эрх байхгүй (403). |
+| CI/CD-ээр тест ажиллуулах | ✔ | Fork дээр CI ногоон ажилласан: CI #1, #2 (`develop`), CI #3 (`main`, merge хийсний дараа). Эх репод Actions ажиллаагүй. |
+| Pull Request-ийг `main` руу merge хийх | ◐ | Өөрийн fork `otgonerdn/RENTX`-ийн `main` руу merge хийсэн (fast-forward, `e57c3c5`). Багийн репо `Programming-process/RENTX`-д write эрх байхгүй (403) тул PR #1 нээлттэй хэвээр. |
 
 ## Лаборатори 6: Үргэлжлүүлэн хөгжүүлэлт ба код хянах
 

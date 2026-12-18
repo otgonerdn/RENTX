@@ -14,13 +14,13 @@
 | Daily Stand-up (15 минут, гурван асуулт) | ◐ | Асуулт бүрт хариулсан тэмдэглэл бичсэн. Гэхдээ багийн бодит уулзалтын тэмдэглэл биш. Багаараа уулзаж, гишүүн бүрийн хариултыг энд нэмнэ. |
 | GitHub дээр Pull Request үүсгэх | ✔ | PR #1: `otgonerdn:feature/booking-calendar` → `Programming-process:main`. |
 | Багийн гишүүнээр code review хийлгэх | ✘ | Одоогоор хийгдээгүй. |
-| CI/CD-ээр тест ажиллуулах | ✔ | Fork дээр CI ногоон ажилласан (CI #1, #2). Эх репод Actions ажиллаагүй. |
-| Pull Request-ийг `main` руу merge хийх | ✘ | Репогийн write эрхтэй хүн хийнэ. Бидэнд эрх байхгүй (403). |
+| CI/CD-ээр тест ажиллуулах | ✔ | Fork дээр CI ногоон ажилласан: CI #1, #2 (`develop`), CI #3 (`main`, merge хийсний дараа). Эх репод Actions ажиллаагүй. |
+| Pull Request-ийг `main` руу merge хийх | ◐ | Өөрийн fork `otgonerdn/RENTX`-ийн `main` руу merge хийсэн (fast-forward, `e57c3c5`). Багийн репо `Programming-process/RENTX`-д write эрх байхгүй (403) тул PR #1 нээлттэй хэвээр. |
 
 ### Үлдсэн ажил
 
 1. Багийн гишүүн PR #1-ийг review хийнэ.
-2. Write эрхтэй хүн `main` руу merge хийнэ.
+2. Write эрхтэй хүн багийн репогийн `main` руу PR #1-ийг merge хийнэ.
 3. Багаараа Daily Stand-up хийж, тэмдэглэлээ энэ тайланд нэмнэ.
 
 ## Сонгосон Sprint backlog
@@ -52,5 +52,6 @@
 
 Код `feature/booking-calendar` салбарт, fork-д push хийгдсэн. Pull Request нээгдсэн:
 [PR #1](https://github.com/Programming-process/RENTX/pull/1) (`main` руу). CI fork дээр
-ногоон ажилласан ([Лаб 8](lab8.md)). Үлдсэн: багийн гишүүний review, `main` руу merge
+ногоон ажилласан ([Лаб 8](lab8.md)). Код өөрийн fork-ийн `main` руу merge хийгдсэн, CI #3
+тэнд амжилттай болсон. Үлдсэн: багийн гишүүний review, багийн репогийн `main` руу merge
 (репогийн write эрхтэй хүн хийнэ).
